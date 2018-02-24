@@ -1,6 +1,4 @@
-## Installing
-
-### npm
+## npm
 
 You can install mmp package with npm:
 
@@ -16,7 +14,7 @@ Then add the mmp library with d3.js to your `index.html`:
         let myMap = mmp.create("map");
     </script>
     
-### CDN
+## CDN
 
 You can also load it using a <script> using the unpkg CDN:
     
