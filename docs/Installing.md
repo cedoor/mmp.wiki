@@ -16,7 +16,7 @@ Then add the mmp library with d3.js to your `index.html`:
     
 ## CDN
 
-You can also load it using a <script> using the unpkg CDN:
+You can also load it using a \<script\> using the unpkg CDN:
     
     <div id="map"></div>
     

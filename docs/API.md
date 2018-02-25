@@ -1,8 +1,8 @@
-<h2>Create instance</h2>
+## Create instance
 
 The library uses an OOP paradigm and allows you to create multiple instances.
 
-<i>mmp</i>.<b>create</b>(<i>id</i>, [<i>options</i>])
+*mmp*.**create**(*id*, [*options*])
 
 Creates a mmp instance. Draw the mind map creating an svg element with the root node within the div element with id equal to the id string passed as parameter. You can optionally pass various options as the following example:
 
@@ -50,75 +50,75 @@ Creates a mmp instance. Draw the mind map creating an svg element with the root 
     
 You can change these options later using the function [map.updateOptions](#map_updateOptions).
 
-<h2>Library version</h2>
+## Library version
 
-<i>mmp</i>.<b>version</b>
+*mmp*.**version**
 
 Contains the version of the current used mmp library.
 
-<h2>Remove instance</h2>
+## Remove instance
 
-<i>map</i>.<b>remove</b>()
+*map*.**remove**()
 
 Removes the map instance and the svg element of the mind map. 
 
-<h2>New map</h2>
+## New map
 
-<i>map</i>.<b>new</b>([<i>map</i>])
+*map*.**new**([*map*])
 
-Creates a new empty mind map. If <i>map</i> is specified, creates a new mind map using mmp json structure. The <i>map</i> parameter must be a JSON-like object, [here](https://gist.github.com/cedoor/9f884ab0d7ad0550aa8edbc3326d6d05) an example. The function [map.exportAsJson](#map_exportAsJson) is available to obtain the json of a map.
+Creates a new empty mind map. If *map* is specified, creates a new mind map using mmp json structure. The *map* parameter must be a JSON-like object, [here](https://gist.github.com/cedoor/9f884ab0d7ad0550aa8edbc3326d6d05) an example. The function [map.exportAsJson](#map_exportAsJson) is available to obtain the json of a map.
 
-<h2>Zoom in</h2>
+## Zoom in
 
-<i>map</i>.<b>zoomIn</b>([<i>duration</i>])
+*map*.**zoomIn**([*duration*])
 
-Zooms in the mind map. If <i>duration</i> (int, milliseconds) is specified, sets the duration of the zoom animation.
+Zooms in the mind map. If *duration* (int, milliseconds) is specified, sets the duration of the zoom animation.
 
-<h2>Zoom out</h2>
+## Zoom out
 
-<i>map</i>.<b>zoomOut</b>([<i>duration</i>])
+*map*.**zoomOut**([*duration*])
 
-Zooms out the mind map. If <i>duration</i> (int, milliseconds) is specified, sets the duration of the zoom animation.
+Zooms out the mind map. If *duration* (int, milliseconds) is specified, sets the duration of the zoom animation.
 
-<h2>Update options</h2>
+## Update options
 
-<i>map</i>.<b>updateOptions</b>(<i>property</i>, <i>value</i>)
+*map*.**updateOptions**(*property*, *value*)
 
-Updates the option <i>property</i> (string, "fontFamily", "centerOnResize", "drag", "zoom", "defaultNode", "rootNode") with the relative value passed as parameter.
+Updates the option *property* (string, "fontFamily", "centerOnResize", "drag", "zoom", "defaultNode", "rootNode") with the relative value passed as parameter.
 
-<h2>Export as JSON</h2>
+## Export as JSON
 
-<i>map</i>.<b>exportAsJson</b>()
+*map*.**exportAsJson**()
 
 Returns a json with the structure of the current mind map.
 
-<h2>Export as image</h2>
+## Export as image
 
-<i>map</i>.<b>exportAsImage</b>(<i>callback</i>, [<i>type</i>])
+*map*.**exportAsImage**(*callback*, [*type*])
 
-Calls the callback passing the URI of the map image as parameter. The <i>type</i> (string) optional parameter is the standard MIME type for the image format to return. If you do not specify this parameter, the default value is a PNG format image.
+Calls the callback passing the URI of the map image as parameter. The *type* (string) optional parameter is the standard MIME type for the image format to return. If you do not specify this parameter, the default value is a PNG format image.
 
-<h2>Undo</h2>
+## Undo
 
-<i>map</i>.<b>undo</b>()
+*map*.**undo**()
 
 Allows to reverse the last one change.
 
-<h2>Redo</h2>
+## Redo
 
-<i>map</i>.<b>redo</b>()
+*map*.**redo**()
 
 Repeats a previously undoed change.
 
-<h2>Center</h2>
+## Center
 
-<i>map</i>.<b>center</b>([<i>type</i>], [<i>duration</i>])
+*map*.**center**([*type*], [*duration*])
 
-Places the root node in the middle of the map and sets the zoom to the original state. If <i>type</i> (string, "position" or "zoom") is specified, updates only the location or updates only the zoom. If <i>duration</i> (int, milliseconds) is specified, sets the duration of the center animation.
+Places the root node in the middle of the map and sets the zoom to the original state. If *type* (string, "position" or "zoom") is specified, updates only the location or updates only the zoom. If *duration* (int, milliseconds) is specified, sets the duration of the center animation.
 
-<h2>Events</h2>
+## Events
 
-<i>map</i>.<b>on</b>(<i>event</i>, <i>callback</i>)
+*map*.**on**(*event*, *callback*)
 
 Calls the callback of the related event passing some parameters.
 
@@ -166,11 +166,11 @@ Calls the callback of the related event passing some parameters.
         locked: boolean;
     }
 
-<h2>Add node</h2>
+## Add node
 
-<i>map</i>.<b>addNode</b>([<i>properties</i>])
+*map*.**addNode**([*properties*])
 
-Adds a node in the map. The added node will be the child of the current selected node. If <i>properties</i> is specified, adds the node with those node properties.
+Adds a node in the map. The added node will be the child of the current selected node. If *properties* is specified, adds the node with those node properties.
 
 Properties:
 
@@ -197,26 +197,26 @@ Properties:
         locked: boolean;
     }
 
-<h2>Select node</h2>
+## Select node
 
-<i>map</i>.<b>selectNode</b>([<i>id</i>])
+*map*.**selectNode**([*id*])
 
-Selects the node with the <i>id</i> (string) passed as parameter or if the id is not specified returns the current selected node. 
+Selects the node with the *id* (string) passed as parameter or if the id is not specified returns the current selected node. 
 
-<h2>Deselect node</h2>
+## Deselect node
 
-<i>map</i>.<b>deselectNode</b>()
+*map*.**deselectNode**()
 
 Deselects the selected node. The deselection is the same as selecting the root node without highlighting.
 
-<h2>Update node properties</h2>
+## Update node properties
 
-<i>map</i>.<b>updateNode</b>(<i>property</i>, <i>value</i>, [<i>graphic</i>])
+*map*.**updateNode**(*property*, *value*, [*graphic*])
 
-Updates the node <i>property</i> (string, "name", "locked", "coordinates", "imageSrc", "imageSize", "backgroundColor", "branchColor", "fontWeight", "fontStyle", "fontSize", "nameColor") with the relative value passed as parameter. If <i>graphic</i> (boolean) is specified and is true, update only graphically the node.
+Updates the node *property* (string, "name", "locked", "coordinates", "imageSrc", "imageSize", "backgroundColor", "branchColor", "fontWeight", "fontStyle", "fontSize", "nameColor") with the relative value passed as parameter. If *graphic* (boolean) is specified and is true, update only graphically the node.
 
-<h2>Remove node</h2>
+## Remove node
 
-<i>map</i>.<b>removeNode</b>([<i>id</i>])
+*map*.**removeNode**([*id*])
 
-Removes the selected node or if <i>id</i> (string) is specified, removes the node with the id passed as parameter.
+Removes the selected node or if *id* (string) is specified, removes the node with the id passed as parameter.
