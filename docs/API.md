@@ -48,7 +48,7 @@ Creates a mmp instance. Draw the mind map creating an svg element with the root 
         }
     });
     
-You can change these options later using the function [map.updateOptions](#map_updateOptions).
+You can change these options later using the function [map.updateOptions](#update-options).
 
 ## Library version
 
@@ -66,7 +66,7 @@ Removes the map instance and the svg element of the mind map.
 
 *map*.**new**([*map*])
 
-Creates a new empty mind map. If *map* is specified, creates a new mind map using mmp json structure. The *map* parameter must be a JSON-like object, [here](https://gist.github.com/cedoor/9f884ab0d7ad0550aa8edbc3326d6d05) an example. The function [map.exportAsJson](#map_exportAsJson) is available to obtain the json of a map.
+Creates a new empty mind map. If *map* is specified, creates a new mind map using mmp json structure. The *map* parameter must be a JSON-like object, [here](https://gist.github.com/cedoor/9f884ab0d7ad0550aa8edbc3326d6d05) an example. The function [map.exportAsJson](#export-as-json) is available to obtain the json of a map.
 
 ## Zoom in
 
