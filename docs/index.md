@@ -1,7 +1,4 @@
-<h1>
-    <img src="https://raw.githubusercontent.com/Mindmapp/mindmapp/master/src/assets/icon/png/32x32.png">
-    Mmp<sup>beta</sup>
-</h1>
+# ![](https://raw.githubusercontent.com/Mindmapp/mindmapp/master/src/assets/icon/png/32x32.png) Mmp<sup>beta</sup>
 
 [![](https://img.shields.io/badge/project-Mindmapp-blue.svg?style=flat-square)](https://github.com/Mindmapp)
 [![](https://img.shields.io/github/license/mindmapp/mmp.svg?style=flat-square)](https://github.com/Mindmapp/mmp/blob/dev/LICENSE)
