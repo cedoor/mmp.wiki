@@ -110,6 +110,12 @@ Allows to reverse the last one change.
 
 Repeats a previously undoed change.
 
+## History
+
+*map*.**history**()
+
+Return all snapshots of the map.
+
 ## Center
 
 *map*.**center**([*type*], [*duration*])
