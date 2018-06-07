@@ -68,6 +68,24 @@ Removes the map instance and the svg element of the mind map.
 
 Creates a new empty mind map. If *map* is specified, creates a new mind map using mmp json structure. The *map* parameter must be a JSON-like object, [here](https://gist.github.com/cedoor/9f884ab0d7ad0550aa8edbc3326d6d05) an example. The function [map.exportAsJson](#export-as-json) is available to obtain the json of a map.
 
+## Copy node
+
+*map*.**copyNode**([*id*])
+
+Copies a node with his children in the mmp clipboard. If *id* is not specified, copies the selected node.
+
+## Cut node
+
+*map*.**cutNode**([*id*])
+
+Removes and copy a node with his children in the mmp clipboard. If *id* is not specified, copies the selected node.
+
+## Paste node
+
+*map*.**pasteNode**([*id*])
+
+Paste the node of the mmp clipboard in the map. If *id* is not specified, paste the nodes of the mmp clipboard in the selected node.
+
 ## Zoom in
 
 *map*.**zoomIn**([*duration*])
@@ -174,9 +192,9 @@ Calls the callback of the related event passing some parameters.
 
 ## Add node
 
-*map*.**addNode**([*properties*])
+*map*.**addNode**([*properties*], [*id*])
 
-Adds a node in the map. The added node will be the child of the current selected node. If *properties* is specified, adds the node with those node properties.
+Adds a node in the map. The added node will be the child of the current selected node. If *properties* is specified, adds the node with those node properties. If *id* is not specified, adds the node as child of the selected node.
 
 Properties:
 
@@ -217,9 +235,9 @@ Deselects the selected node. The deselection is the same as selecting the root n
 
 ## Update node properties
 
-*map*.**updateNode**(*property*, *value*, [*graphic*])
+*map*.**updateNode**(*property*, *value*, [*graphic*], [*id*])
 
-Updates the node *property* (string, "name", "locked", "coordinates", "imageSrc", "imageSize", "backgroundColor", "branchColor", "fontWeight", "fontStyle", "fontSize", "nameColor") with the relative value passed as parameter. If *graphic* (boolean) is specified and is true, update only graphically the node.
+Updates the node *property* (string, "name", "locked", "coordinates", "imageSrc", "imageSize", "backgroundColor", "branchColor", "fontWeight", "fontStyle", "fontSize", "nameColor") with the relative value passed as parameter. If *graphic* (boolean) is specified and is true, update only graphically the node. If *id* is not specified, update the selected node.
 
 ## Remove node
 
