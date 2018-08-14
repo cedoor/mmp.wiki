@@ -68,24 +68,6 @@ Removes the map instance and the svg element of the mind map.
 
 Creates a new empty mind map. If *map* is specified, creates a new mind map using mmp json structure. The *map* parameter must be a JSON-like object, [here](https://gist.github.com/cedoor/9f884ab0d7ad0550aa8edbc3326d6d05) an example. The function [map.exportAsJson](#export-as-json) is available to obtain the json of a map.
 
-## Copy node
-
-*map*.**copyNode**([*id*])
-
-Copies a node with his children in the mmp clipboard. If *id* is not specified, copies the selected node.
-
-## Cut node
-
-*map*.**cutNode**([*id*])
-
-Removes and copy a node with his children in the mmp clipboard. If *id* is not specified, copies the selected node.
-
-## Paste node
-
-*map*.**pasteNode**([*id*])
-
-Paste the node of the mmp clipboard in the map. If *id* is not specified, paste the nodes of the mmp clipboard in the selected node.
-
 ## Zoom in
 
 *map*.**zoomIn**([*duration*])
@@ -244,3 +226,27 @@ Updates the node *property* (string, "name", "locked", "coordinates", "imageSrc"
 *map*.**removeNode**([*id*])
 
 Removes the selected node or if *id* (string) is specified, removes the node with the id passed as parameter.
+
+## Copy node
+
+*map*.**copyNode**([*id*])
+
+Copies a node with his children in the mmp clipboard. If *id* is not specified, copies the selected node.
+
+## Cut node
+
+*map*.**cutNode**([*id*])
+
+Removes and copy a node with his children in the mmp clipboard. If *id* is not specified, copies the selected node.
+
+## Paste node
+
+*map*.**pasteNode**([*id*])
+
+Paste the node of the mmp clipboard in the map. If *id* is not specified, paste the nodes of the mmp clipboard in the selected node.
+
+## Node children
+
+*map*.**nodeChildren**([*id*])
+
+Return the children of the node specified with id. If *id* is not specified, return the children of the selected node.
