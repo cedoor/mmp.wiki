@@ -209,6 +209,12 @@ Properties:
 
 Selects the node with the *id* (string) passed as parameter or the position ("left", "right", "down", "up"). If the id is not specified returns the current selected node. 
 
+## Edit node
+
+*map*.**editNode**()
+
+Focus on the text of the selected node.
+
 ## Deselect node
 
 *map*.**deselectNode**()
